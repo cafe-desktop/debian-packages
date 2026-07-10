@@ -1,0 +1,51 @@
+Format: 1.8
+Date: Fri, 01 Jan 2027 20:59:48 +0100
+Source: bte2.91
+Binary: gir1.2-bte-2.91 libbte-2.91-0 libbte-2.91-0-dbgsym libbte-2.91-0-udeb libbte-2.91-common libbte-2.91-common-dbgsym libbte-2.91-dev libbte-2.91-doc
+Architecture: amd64 all
+Version: 2.1.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Pablo Barciela <scow@riseup.net>
+Changed-By: Pablo Barciela <scow@riseup.net>
+Description:
+ gir1.2-bte-2.91 - GObject introspection data for the BTE library
+ libbte-2.91-0 - Terminal emulator widget for CTK+ 3.0 - runtime files
+ libbte-2.91-0-udeb - Terminal emulator widget for CTK+ 3.0 - minimal runtime (udeb)
+ libbte-2.91-common - Terminal emulator widget for CTK+ 3.0 - common files
+ libbte-2.91-dev - Terminal emulator widget for CTK+ 3.0 - development files
+ libbte-2.91-doc - Terminal emulator widget for CTK+ 3.0 - documentation
+Changes:
+ bte2.91 (2.1.0-1) unstable; urgency=medium
+ .
+   * New upstream release
+Checksums-Sha1:
+ 9dd7f6d023b8c270e8066987a8593045955db9b6 16879 bte2.91_2.1.0-1_amd64.buildinfo
+ eb6cc924f6d2f1cfef0e54a0a65f88187faf8297 10420 gir1.2-bte-2.91_2.1.0-1_amd64.deb
+ 4efc27143585f963cffd6f4f9d1a6b75be2b9480 1836744 libbte-2.91-0-dbgsym_2.1.0-1_amd64.deb
+ 740c4c01bbf096af7d9c86397f0561a3f725b2db 270512 libbte-2.91-0-udeb_2.1.0-1_amd64.udeb
+ 97bf2db5af6b32499d0c6c5e68389f73d026a58c 208920 libbte-2.91-0_2.1.0-1_amd64.deb
+ de96c554ca377d15606f7a4561bff2ab08077fff 6780 libbte-2.91-common-dbgsym_2.1.0-1_amd64.deb
+ c60c38660c455bbc9d62bb77358f13972b216d7b 25444 libbte-2.91-common_2.1.0-1_amd64.deb
+ 99bd5284300aabc9b2b3ed254291746ba7513873 35212 libbte-2.91-dev_2.1.0-1_amd64.deb
+ 525f79741e0505e2d666cff1a95fe84e4fe8674d 43996 libbte-2.91-doc_2.1.0-1_all.deb
+Checksums-Sha256:
+ 7668b16deef8526b5c6b8138cd00d701b74ef0206d1b2c75d59367fe30fb4356 16879 bte2.91_2.1.0-1_amd64.buildinfo
+ a2764fa1602cca90da8c315100dc7ad0725725e24d741520634d47ae40ee99c8 10420 gir1.2-bte-2.91_2.1.0-1_amd64.deb
+ f165ddc4ef6313c349ba435193c76279973c69fdab2b48a9b41011f7bb13a4ab 1836744 libbte-2.91-0-dbgsym_2.1.0-1_amd64.deb
+ 867bf8e01ee003343bb98aee08a2c70f00272c3e3603c00377bb4dfd099a9083 270512 libbte-2.91-0-udeb_2.1.0-1_amd64.udeb
+ 1687b7a1fca440874eb257239140d1ac8692593318efc4796686a8205fbc7fe6 208920 libbte-2.91-0_2.1.0-1_amd64.deb
+ ab3a1219f5aa42d812eecad176a452c2bb919c75a46d78faf08544e9c3d224e8 6780 libbte-2.91-common-dbgsym_2.1.0-1_amd64.deb
+ 2cf5bc9b42ec43afdb0d41af73ed71832501a9e3a1467fc4de9c60668892e3b8 25444 libbte-2.91-common_2.1.0-1_amd64.deb
+ 0db8dc771231c7d5b64464ff558816c75ad997d0ee58c9c2beb6d3e35ee013a0 35212 libbte-2.91-dev_2.1.0-1_amd64.deb
+ bb77876d48e5811d29fb42c10db2f3b853554645783d8657898004f788bfefaf 43996 libbte-2.91-doc_2.1.0-1_all.deb
+Files:
+ 5404d00b1bd8ea39b6d3ea6643298386 16879 libs optional bte2.91_2.1.0-1_amd64.buildinfo
+ d18e97741d2decb5611dd3c390ed93c8 10420 introspection optional gir1.2-bte-2.91_2.1.0-1_amd64.deb
+ 0f2d155186d11ef32c59a5ba1c32f994 1836744 debug optional libbte-2.91-0-dbgsym_2.1.0-1_amd64.deb
+ fca46786b0356b634bdb64d50b4eddb2 270512 debian-installer optional libbte-2.91-0-udeb_2.1.0-1_amd64.udeb
+ 2a1d179735145b8d4abca4cde9e196f0 208920 libs optional libbte-2.91-0_2.1.0-1_amd64.deb
+ 5a84516f5a40b347ddb5603ea04fbdd2 6780 debug optional libbte-2.91-common-dbgsym_2.1.0-1_amd64.deb
+ 23f33999e056c6ee386d590934cd4084 25444 libs optional libbte-2.91-common_2.1.0-1_amd64.deb
+ 2030d76092d38751db42cbd221053322 35212 libdevel optional libbte-2.91-dev_2.1.0-1_amd64.deb
+ 537acc5184f11518b22fb6b4ea019cfa 43996 doc optional libbte-2.91-doc_2.1.0-1_all.deb

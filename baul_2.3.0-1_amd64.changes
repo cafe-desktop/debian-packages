@@ -1,0 +1,52 @@
+Format: 1.8
+Date: Wed, 30 Dec 2026 19:24:10 +0100
+Source: baul
+Binary: baul baul-common baul-dbgsym gir1.2-baul-2.0 libbaul-extension-dev libbaul-extension-doc libbaul-extension2 libbaul-extension2-dbgsym
+Architecture: all amd64
+Version: 2.3.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Pablo Barciela <scow@riseup.net>
+Changed-By: Pablo Barciela <scow@riseup.net>
+Description:
+ baul       - file manager for the CAFE desktop
+ baul-common - file manager for the CAFE desktop (common files)
+ gir1.2-baul-2.0 - GObject introspection data for Baul
+ libbaul-extension-dev - libraries for Baul components (development files)
+ libbaul-extension-doc - libraries for Baul components (API documentation files)
+ libbaul-extension2 - libraries for Baul components
+Changes:
+ baul (2.3.0-1) unstable; urgency=medium
+ .
+   * control: Replaces libbaul-extension1 with a version
+   * New upstream release
+Checksums-Sha1:
+ 6e84317dc2e1bea644374f9b53463485a4cd2c85 2331392 baul-common_2.3.0-1_all.deb
+ a2478a60d57fba78a7f61e59d235e4e15a9f7de0 3860228 baul-dbgsym_2.3.0-1_amd64.deb
+ 89fc4fa5c3bbf0681a80fcdd443dfc86ee0eb9e3 18216 baul_2.3.0-1_amd64.buildinfo
+ 09ce3b626e8f6afa853f57924c581bf6bda62a02 853252 baul_2.3.0-1_amd64.deb
+ 02284da9332f462d7dd90dc01631afb960789002 11468 gir1.2-baul-2.0_2.3.0-1_amd64.deb
+ 00bb3b9449fff5f0e8a3129f89ac111fe47a0e81 23236 libbaul-extension-dev_2.3.0-1_amd64.deb
+ 0bf965a9cec5a28bda65a6b83a86599371064737 28724 libbaul-extension-doc_2.3.0-1_all.deb
+ 4df59eea7489306b30df3ac3cab2657620d781b2 41624 libbaul-extension2-dbgsym_2.3.0-1_amd64.deb
+ 101e07c87ce989a87789f03982bef2006c34182d 20012 libbaul-extension2_2.3.0-1_amd64.deb
+Checksums-Sha256:
+ a7eb37ccb10fd2ecfa18c2aea556b855644e9ada273c580a88e71cd85d51b521 2331392 baul-common_2.3.0-1_all.deb
+ 985d2f6251299556860d5379df115b86e6db1fd32f997861ef642b1049e67b95 3860228 baul-dbgsym_2.3.0-1_amd64.deb
+ 2adf7fc89eb59e924449c8f785e02e4f15513f75020b235817ab16defc0ef562 18216 baul_2.3.0-1_amd64.buildinfo
+ 4c2547c52501a0f0232cdf8a755f010f88f4e461bc08b5f88b12e75f54a5b0fa 853252 baul_2.3.0-1_amd64.deb
+ 7252e4be60ba012d9f67e853ba9257553de4ee50a3f69f4a8b688efc8afd0237 11468 gir1.2-baul-2.0_2.3.0-1_amd64.deb
+ c681a82109d7c4e58b42ae5eda7c80602e316caf5e26bb4ba2bfae57f3ea31ee 23236 libbaul-extension-dev_2.3.0-1_amd64.deb
+ ba806d0757fbe3f5c7562926f56d7e73519eecc7d9468d2fae3416881f30aa5a 28724 libbaul-extension-doc_2.3.0-1_all.deb
+ 50a59f077ce8d734dc7924baead11776073b18b904e0a6824fab668ee63b6a1a 41624 libbaul-extension2-dbgsym_2.3.0-1_amd64.deb
+ c669100520109ab87cd3acf3abaa87cfaafb01904e0d733ad8ba3b0d3b68f29f 20012 libbaul-extension2_2.3.0-1_amd64.deb
+Files:
+ 7f1f9ad0a792bbd7270290afdf412f7d 2331392 utils optional baul-common_2.3.0-1_all.deb
+ ba881a73a6b96227b2bc2fbdb0b25216 3860228 debug optional baul-dbgsym_2.3.0-1_amd64.deb
+ ffeddedb7ed36581500ab55e399ad80e 18216 utils optional baul_2.3.0-1_amd64.buildinfo
+ 38a951f15633dbfc27ec978e3d2b3e76 853252 utils optional baul_2.3.0-1_amd64.deb
+ 637ed66a276a3b8cd1932e2905254015 11468 introspection optional gir1.2-baul-2.0_2.3.0-1_amd64.deb
+ 9f2e4cc77473207d1cf1fcee30001c36 23236 libdevel optional libbaul-extension-dev_2.3.0-1_amd64.deb
+ c22e0c8e94a35c6fc74ca11450594d29 28724 doc optional libbaul-extension-doc_2.3.0-1_all.deb
+ e013686c729d3a7476dd66f79a5af13e 41624 debug optional libbaul-extension2-dbgsym_2.3.0-1_amd64.deb
+ b9537c3907959128ab8d2b3aceeca3b1 20012 libs optional libbaul-extension2_2.3.0-1_amd64.deb

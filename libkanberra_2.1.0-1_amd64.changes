@@ -1,0 +1,80 @@
+Format: 1.8
+Date: Thu, 24 Dec 2026 19:54:32 +0100
+Source: libkanberra
+Binary: gnome-session-kanberra gnome-session-kanberra-dbgsym libkanberra-ctk-common-dev libkanberra-ctk3-0 libkanberra-ctk3-0-dbgsym libkanberra-ctk3-dev libkanberra-ctk3-module libkanberra-ctk3-module-dbgsym libkanberra-dev libkanberra-doc libkanberra-gstreamer libkanberra-gstreamer-dbgsym libkanberra-pulse libkanberra-pulse-dbgsym libkanberra0 libkanberra0-dbgsym
+Architecture: amd64 all
+Version: 2.1.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Pablo Barciela <scow@riseup.net>
+Changed-By: Pablo Barciela <scow@riseup.net>
+Description:
+ gnome-session-kanberra - GNOME session log in and log out sound events
+ libkanberra-ctk-common-dev - simple interface for playing event sounds (CTK+ shared developmen
+ libkanberra-ctk3-0 - CTK+ 3.0 helper for playing widget event sounds with libkanberra
+ libkanberra-ctk3-dev - simple interface for playing event sounds (CTK+ 3 development fil
+ libkanberra-ctk3-module - translates CTK3 widgets signals to event sounds
+ libkanberra-dev - simple interface for playing event sounds (development files)
+ libkanberra-doc - simple abstract interface for playing event sounds - doc
+ libkanberra-gstreamer - GStreamer backend for libkanberra
+ libkanberra-pulse - PulseAudio backend for libkanberra
+ libkanberra0 - simple abstract interface for playing event sounds
+Changes:
+ libkanberra (2.1.0-1) unstable; urgency=medium
+ .
+   * Fix lintian warning symbols-file-contains-debian-revision
+   * New upstream release
+Checksums-Sha1:
+ 205f458e7cb906e4f14ab97e8f1c1d8771b515a5 2684 gnome-session-kanberra-dbgsym_2.1.0-1_amd64.deb
+ 9e666751b37e4f343a9e65240c3032159a3ac45c 7116 gnome-session-kanberra_2.1.0-1_amd64.deb
+ 0d45bdf656b4703f0d27486f715634d8028798de 3056 libkanberra-ctk-common-dev_2.1.0-1_all.deb
+ f51b2cfaeb174246603f0c88bc38df40e63a2a18 2832 libkanberra-ctk3-0-dbgsym_2.1.0-1_amd64.deb
+ 08f3972efa93ffd4c227eca07c0939ca3f0e9509 8136 libkanberra-ctk3-0_2.1.0-1_amd64.deb
+ ed3885be4ceff71d9ed8ead0e9274cee78b7e1e6 2636 libkanberra-ctk3-dev_2.1.0-1_amd64.deb
+ 58d6f3510aabfa0ade6d202fe310b8491644258e 3252 libkanberra-ctk3-module-dbgsym_2.1.0-1_amd64.deb
+ db104a1531ef6149e0a154f2daa88ba99ce853e1 10020 libkanberra-ctk3-module_2.1.0-1_amd64.deb
+ 6764553b3245ac83879011245cad3cd92ec1b243 6708 libkanberra-dev_2.1.0-1_amd64.deb
+ 8c2c4a084293978c2822536443e299c29f8d2112 20104 libkanberra-doc_2.1.0-1_all.deb
+ 4b7c011337df6eaba830999ff2d792956ea65886 3000 libkanberra-gstreamer-dbgsym_2.1.0-1_amd64.deb
+ 64d8baeb6a556ae27dcc9574249737808eb1b6be 8352 libkanberra-gstreamer_2.1.0-1_amd64.deb
+ ae626ecbad26fcbcd4796244ce9fca3379528eda 3200 libkanberra-pulse-dbgsym_2.1.0-1_amd64.deb
+ e91d149cb6264c0df7917c2fc0652115f99331a1 11652 libkanberra-pulse_2.1.0-1_amd64.deb
+ 1a57dbc79b957b6fd54bbd319faf534bd7794bad 5724 libkanberra0-dbgsym_2.1.0-1_amd64.deb
+ b027d78de61de8ee93deffffedbc8389ba544b48 31688 libkanberra0_2.1.0-1_amd64.deb
+ de3b24ea1ae906c8d73979601cf7687e6deca3dd 19502 libkanberra_2.1.0-1_amd64.buildinfo
+Checksums-Sha256:
+ b5187375033fa4030b8a4185a34f38981a7857e1b69b733b54c09275f805510c 2684 gnome-session-kanberra-dbgsym_2.1.0-1_amd64.deb
+ ff9f1d164bb0a81a600daaf990379ddf9f495d1995258a7376d3f2f3b8a2f9d6 7116 gnome-session-kanberra_2.1.0-1_amd64.deb
+ bdc5e8abfdca0d538a743642d0470fe5fa2fd730de8a6dc7fc42ddca7279c9e9 3056 libkanberra-ctk-common-dev_2.1.0-1_all.deb
+ 691a1a67803a4d441d48ce0ff9293a20cff297c3c8cb94f5b044eb9781439025 2832 libkanberra-ctk3-0-dbgsym_2.1.0-1_amd64.deb
+ 591c979f3c7f3223905b7d73956cf7b9b436c0e5d8653d8ee0c242cb61760b20 8136 libkanberra-ctk3-0_2.1.0-1_amd64.deb
+ ddddf753b4b77442081942496f6f572a8907a6fca64218d93abaf0e3313a8eca 2636 libkanberra-ctk3-dev_2.1.0-1_amd64.deb
+ e1937534951ffca4a519317160da56515d5cfb98e5a79196b3f99693eca00ed7 3252 libkanberra-ctk3-module-dbgsym_2.1.0-1_amd64.deb
+ fb0fcf25aae88e68bd8311218a30cf20dab9e4c30baa83ca8a5b076a29bfa863 10020 libkanberra-ctk3-module_2.1.0-1_amd64.deb
+ c560b3850690504210612619d138e2ac8a301cc919bee13332b74f369c54d1b4 6708 libkanberra-dev_2.1.0-1_amd64.deb
+ f63ee6ff81c742806ab5b5c3057b91bfe959eb2b8ae903b8038563e757132c19 20104 libkanberra-doc_2.1.0-1_all.deb
+ 1b9597df5e2f87be4acafec002ca18135f081a164eb94d72d91e5344b6d17fa6 3000 libkanberra-gstreamer-dbgsym_2.1.0-1_amd64.deb
+ 3bf2cdc37d957b1ed2ef4486c514fdba870f49600d1b4e15b404ee91729a02d6 8352 libkanberra-gstreamer_2.1.0-1_amd64.deb
+ 65edf4f276f47c6197dd5fb7390e4c8b10cb3bcffc46731cec190c7d9eafe0b2 3200 libkanberra-pulse-dbgsym_2.1.0-1_amd64.deb
+ 3c8820659cd44c8b7af9d5ae9bc107fdc9c1bdf7173671971bbc01537fed35ee 11652 libkanberra-pulse_2.1.0-1_amd64.deb
+ 1b80e6882f598130f13361b247a16c2dd8c08dcff99dd08f26229c755233726d 5724 libkanberra0-dbgsym_2.1.0-1_amd64.deb
+ 0201f9c7aa9375afe990de7fa4c7368b103c8e13d2ea4dcd7023c5c363a401b8 31688 libkanberra0_2.1.0-1_amd64.deb
+ 270aeeb42383fa88e33439234b3f09b96a76cd82ee954ce7982043d2d7644550 19502 libkanberra_2.1.0-1_amd64.buildinfo
+Files:
+ f2626248edb27b55acc5876b1a9ec433 2684 debug optional gnome-session-kanberra-dbgsym_2.1.0-1_amd64.deb
+ 389071ecabca9d003237685328e4f762 7116 gnome optional gnome-session-kanberra_2.1.0-1_amd64.deb
+ fd1735fde217c7ee5c77ac5ac523b200 3056 libdevel optional libkanberra-ctk-common-dev_2.1.0-1_all.deb
+ d36b5582921840c267d0527e661607e3 2832 debug optional libkanberra-ctk3-0-dbgsym_2.1.0-1_amd64.deb
+ e2dacba08e14dbc3b6788aa9f1ec5a4c 8136 libs optional libkanberra-ctk3-0_2.1.0-1_amd64.deb
+ 810357bcd9f205666121304f2fcc54dc 2636 libdevel optional libkanberra-ctk3-dev_2.1.0-1_amd64.deb
+ b50dd4038d8f57a2c4211e9271b8810f 3252 debug optional libkanberra-ctk3-module-dbgsym_2.1.0-1_amd64.deb
+ 4d473eb0b31ca071c8421f5930c618e5 10020 libs optional libkanberra-ctk3-module_2.1.0-1_amd64.deb
+ d492d803ff64d7bc53dad0debd07870a 6708 libdevel optional libkanberra-dev_2.1.0-1_amd64.deb
+ f3b7aa2cd548845d543b6d8fb9be9ab6 20104 doc optional libkanberra-doc_2.1.0-1_all.deb
+ 93115fce641935db38cc8c0de3787125 3000 debug optional libkanberra-gstreamer-dbgsym_2.1.0-1_amd64.deb
+ 64c539ac9d7dff15d21df5782c55cf33 8352 libs optional libkanberra-gstreamer_2.1.0-1_amd64.deb
+ d1cfa01034d4ec3cf1aa5353fdde46b1 3200 debug optional libkanberra-pulse-dbgsym_2.1.0-1_amd64.deb
+ e2458cba1dba4d928bc0fb0a51487397 11652 libs optional libkanberra-pulse_2.1.0-1_amd64.deb
+ f41ae06ab32fe3a3283108f3231d77db 5724 debug optional libkanberra0-dbgsym_2.1.0-1_amd64.deb
+ feab812d0d459a057102de5e828f579d 31688 libs optional libkanberra0_2.1.0-1_amd64.deb
+ 2c055daac971d74006d8587704a1111f 19502 libs optional libkanberra_2.1.0-1_amd64.buildinfo
