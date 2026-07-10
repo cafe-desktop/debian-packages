@@ -1,0 +1,47 @@
+Format: 1.8
+Date: Mon, 14 Dec 2026 11:39:42 +0100
+Source: libbean
+Binary: gir1.2-bean-2.0 libbean-2.0-0 libbean-2.0-0-dbgsym libbean-common libbean-dev libbean-doc libbean-doc-dbgsym
+Architecture: amd64 all
+Version: 2.3.0-1
+Distribution: unstable
+Urgency: medium
+Maintainer: Pablo Barciela <scow@riseup.net>
+Changed-By: Pablo Barciela <scow@riseup.net>
+Description:
+ gir1.2-bean-2.0 - Application plugin library (introspection files)
+ libbean-2.0-0 - Application plugin library
+ libbean-common - Application plugin library (common files)
+ libbean-dev - Application plugin library (development files)
+ libbean-doc - Application plugin library (documentation)
+Changes:
+ libbean (2.3.0-1) unstable; urgency=medium
+ .
+   * New upstream release
+Checksums-Sha1:
+ 31a5216082725ac415082e0f04bba32bbc7cb2ce 6552 gir1.2-bean-2.0_2.3.0-1_amd64.deb
+ 2756731d75b305b9b8d77d2e7c4b3bdc08b851b2 11608 libbean-2.0-0-dbgsym_2.3.0-1_amd64.deb
+ 68beda3d68188e083d0ef675dc8ce28b76015dd3 52872 libbean-2.0-0_2.3.0-1_amd64.deb
+ 88e1c9b126ed2daeedd5fd895fd607fa25b24e01 40096 libbean-common_2.3.0-1_all.deb
+ 18d21564614d6bed963ba1cc454ab68b7864ebe9 25468 libbean-dev_2.3.0-1_amd64.deb
+ 40461727147601ae846c798f37df63f390bde5cc 4852 libbean-doc-dbgsym_2.3.0-1_amd64.deb
+ c0a21dcf7d6f9ee71992071335447031c3e81ef7 66924 libbean-doc_2.3.0-1_amd64.deb
+ 73bf6cdcaea9f2766ad32b0b6c12ec8edf657c0d 17746 libbean_2.3.0-1_amd64.buildinfo
+Checksums-Sha256:
+ 1ef82ddc3ad73f93d9bdab54355e24e227744f9955228c2972816914ac56941d 6552 gir1.2-bean-2.0_2.3.0-1_amd64.deb
+ 5f0afcef94742f467080c6b1c69e935c84037ad8add81bae04d4d37073a83432 11608 libbean-2.0-0-dbgsym_2.3.0-1_amd64.deb
+ f4d49959f4a261ac1236d97266653e0ef8b696a7c09d219df4c47b84dfdd4caf 52872 libbean-2.0-0_2.3.0-1_amd64.deb
+ 30f515d4c4daab0c2b73aa214b286cb0616549d41b95300a73ec3346c0d77b6b 40096 libbean-common_2.3.0-1_all.deb
+ feb969933aefd179f84e41085bf064a759065fec8f19f7168f8c61f27c503c68 25468 libbean-dev_2.3.0-1_amd64.deb
+ 1c188d2c05ace1795474f47d3649ffda39ec604639cefb2833332776e05eb211 4852 libbean-doc-dbgsym_2.3.0-1_amd64.deb
+ 87e7bf2b56f265c00f9a493830ed68af96caf25247bd8d8ef6a7f940f975e098 66924 libbean-doc_2.3.0-1_amd64.deb
+ 5266007bfe55453e7ded6e71fd641fe4f12f3878558ccba845bee0beb37d6026 17746 libbean_2.3.0-1_amd64.buildinfo
+Files:
+ ab5aef0405cbe8a30aba21df53970a9d 6552 introspection optional gir1.2-bean-2.0_2.3.0-1_amd64.deb
+ 0b35382c9a1c396dfe84bde2bfed3682 11608 debug optional libbean-2.0-0-dbgsym_2.3.0-1_amd64.deb
+ 7fc5d5c016f9833a03f8046171911d07 52872 libs optional libbean-2.0-0_2.3.0-1_amd64.deb
+ 19079d173414fcad72e6785e1e2b26d4 40096 libs optional libbean-common_2.3.0-1_all.deb
+ d77714d2151229556bed5d809ea2a214 25468 libdevel optional libbean-dev_2.3.0-1_amd64.deb
+ e021bfb026987461d1f3e7c0bcfc578e 4852 debug optional libbean-doc-dbgsym_2.3.0-1_amd64.deb
+ bb9fd6dfee3b7fdb88383ef3da051c1b 66924 doc optional libbean-doc_2.3.0-1_amd64.deb
+ 5f0eab9590c35275bf3512a664cda71d 17746 libs optional libbean_2.3.0-1_amd64.buildinfo
