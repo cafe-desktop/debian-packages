@@ -1,24 +1,14 @@
 libkanberra for Debian
 ----------------------
 
-libkanberra can use different backends: null, ALSA, PulseAudio, OSS,
-GStreamer.
+libkanberra can use different backends: ALSA, PulseAudio, OSS and
+GStreamer. The core library and the ALSA (Linux) or OSS (other systems)
+module are shipped in libkanberra0; the PulseAudio and GStreamer modules
+are shipped in libkanberra-pulse and libkanberra-gstreamer, so that each
+backend can be installed independently.
 
-Since the PulseAudio backend requires PulseAudio >= 0.9.11, this
-package uses ALSA for testing purposes. It is planned to use
-PulseAudio as soon as it is released.
+The CTK+ 3 module (libkanberra-ctk3-module) is loaded by CTK+ programs
+when the CTK_MODULES environment variable contains the string
+"kanberra-ctk-module".
 
-It is also planned to have different inter-conflicting packages for
-configurable backend installation.
-
-The CTK+ module is loaded when the CTK_MODULES environment variable
-contains the string "kanberra-ctk-module". Lennart proposed to enable
-this by default when the package is installed. I have to figure out
-how to do it correctly in Debian.
-
-This package target "experimental": libkanberra-ctk requires CTK+
-2.13.4 in order to take the XSETTINGS configuration. However, CTK+
-2.13 is not available in Debian. But the package still compile with
-older version. A patch is included to avoid spurious debug messages.
-
- -- Marc-Andre Lureau <marcandre.lureau@gmail.com>, Thu, 28 Aug 2008 19:55:54 +0300
+ -- Pablo Barciela <scow@riseup.net>, Thu, 24 Dec 2026 21:09:41 +0100

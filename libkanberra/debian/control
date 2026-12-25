@@ -69,22 +69,6 @@ Description: GStreamer backend for libkanberra
  .
  This package contains the GStreamer backend for libkanberra.
 
-Package: libkanberra-ctk-common-dev
-Section: libdevel
-Architecture: all
-Multi-Arch: foreign
-Depends: ${misc:Depends}
-Description: simple interface for playing event sounds (CTK+ shared development files)
- libkanberra-ctk provides a few functions that simplify
- libkanberra usage from CTK+.
- .
- Contextual information is needed to play event sound. This library
- can help to compile directly event sounds property lists based on
- active CtkWidget objects or GdkEvent events.
- .
- This package contains common headers for developing
- applications using libkanberra-ctk and libkanberra-ctk3
-
 Package: libkanberra-ctk3-0
 Architecture: any
 Multi-Arch: same
@@ -96,7 +80,7 @@ Description: CTK+ 3.0 helper for playing widget event sounds with libkanberra
  .
  Contextual information is needed to play event sound. This library
  can help to compile directly event sounds property lists based on
- active CtkWidget objects or GdkEvent events.
+ active CtkWidget objects or CdkEvent events.
 
 Package: libkanberra-ctk3-dev
 Section: libdevel
@@ -105,15 +89,16 @@ Multi-Arch: same
 Depends: ${misc:Depends},
          libkanberra-ctk3-0 (= ${binary:Version}),
          libkanberra-dev (= ${binary:Version}),
-         libkanberra-ctk-common-dev,
          libctk-3-dev
+Breaks: libkanberra-ctk-common-dev
+Replaces: libkanberra-ctk-common-dev
 Description: simple interface for playing event sounds (CTK+ 3 development files)
  libkanberra-ctk3 provides a few functions that simplify
  libkanberra usage from CTK+ 3.0.
  .
  Contextual information is needed to play event sound. This library
  can help to compile directly event sounds property lists based on
- active CtkWidget objects or GdkEvent events.
+ active CtkWidget objects or CdkEvent events.
  .
  This package contains headers and libraries for developing
  applications that play event sounds with libkanberra-ctk.

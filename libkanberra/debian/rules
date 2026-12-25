@@ -34,13 +34,10 @@ override_dh_auto_configure:
 
 override_dh_makeshlibs:
 	dh_makeshlibs \
-		--exclude=usr/lib/$(DEB_HOST_MULTIARCH)/ctk-2.0/modules \
 		--exclude=usr/lib/$(DEB_HOST_MULTIARCH)/ctk-3.0/modules \
 		--exclude=usr/lib/$(DEB_HOST_MULTIARCH)/libkanberra-1.0 -- -c4
 
 override_dh_install:
-	cp -a src/kanberra-ctk-module.desktop \
-	      debian/tmp/usr/lib/$(DEB_HOST_MULTIARCH)/gnome-settings-daemon-3.0/ctk-modules/kanberra-ctk3-module.desktop
 	find debian/tmp -name '*.la' -print -delete
 	dh_install
 
