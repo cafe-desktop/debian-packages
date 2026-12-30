@@ -79,7 +79,7 @@ Multi-Arch: same
 Pre-Depends: ${misc:Pre-Depends},
 Depends: ${misc:Depends},
          ${shlibs:Depends},
-Replaces: libbaul-extension1,
+Replaces: libbaul-extension1 (<< 2.1.0),
 Description: libraries for Baul components
  Baul is the official file manager for the CAFE desktop. It allows one
  to browse directories, preview files and launch applications associated
