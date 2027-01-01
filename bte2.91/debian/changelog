@@ -1,3 +1,9 @@
+bte2.91 (2.1.0-1) unstable; urgency=medium
+
+  * New upstream release
+
+ -- Pablo Barciela <scow@riseup.net>  Fri, 01 Jan 2027 20:59:48 +0100
+
 bte2.91 (2.0.0-1) unstable; urgency=medium
 
   * symbols: ignore c++ stl symbols exported since gcc 16
